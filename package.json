@@ -1,0 +1,28 @@
+{
+  "name": "np-html-editor",
+  "version": "1.0.0",
+  "description": "Бесплатный визуальный редактор текста онлайн: вставьте текст из Word, расставьте заголовки, выделите жирным и курсивом — на выходе чистый HTML или Markdown. WYSIWYG-редактор с просмотром и правкой кода, без регистрации.",
+  "keywords": [
+    "nepolyakov",
+    "marketing",
+    "seo",
+    "tools",
+    "html",
+    "editor",
+    "wysiwyg"
+  ],
+  "homepage": "https://nepolyakov.ru/tools/html-editor",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s45k3/np-html-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/s45k3/np-html-editor/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Nikolai Polyakov",
+    "url": "https://nepolyakov.ru"
+  },
+  "private": false
+}
